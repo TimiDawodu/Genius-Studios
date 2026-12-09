@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Genius Studios is an audiovisual studio for creatives, offering music, film, photography and podcasts. Explore services and plan a session."><meta name="theme-color" content="#101010"><title>Genius Studios — Create. Perform. Play.</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body id="top">
+<header class="site-header">
+  <a class="brand" href="#top">genius studios</a>
+  <div class="actions">
+    <a class="booking-link" href="#book">Book a session</a>
+    <button id="menu-button" class="menu-button" aria-haspopup="dialog"><span>Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
+  </div>
+</header>
+<dialog id="menu" aria-label="Site menu"><button class="close" aria-label="Close menu">×</button><nav aria-label="Expanded navigation"><a href="#work">Projects.</a><a href="#services">Services.</a><a href="#studios">Studio.</a><a href="#pricing">Pricing.</a><a href="#book">Contact.</a></nav></dialog>
+<main>
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-center">
+    <h1 id="hero-title"><span class="hero-create">Create</span> <span class="hero-perform">Perform</span> <span class="play"><i>P</i><i>L</i><i>A</i><i>Y</i></span></h1>
+    <p class="hero-description">Audiovisual facility for creatives</p>
+    <ul class="hero-services" aria-label="Studio services"><li>Music production</li><li>Video production</li><li>Podcast</li><li>Photography</li><li>Performance video</li><li>Talking heads</li></ul>
+  </div>
+  <p class="hero-tagline">Creativity out of the ordinary</p>
+</section>
+<section id="services" class="services">
+<div class="wrap section-head"><div><p class="cap orange">THE SERVICE TOUR</p><h2>Step inside.</h2></div><div><p>Scroll through the rooms or pick a service.</p><button class="pill" id="sound" aria-pressed="false">Sound off</button></div></div>
+<div class="tour" id="tour">
+  <div class="sticky">
+    <div class="tour-console"><div class="stations" aria-label="Service tour controls"></div><output id="tour-count"></output></div>
+    <div class="stage" data-room="music">
+      <div class="wall"></div><div class="floor"></div><div class="spotlight"></div>
+      <div class="set" aria-hidden="true"><div class="prop"></div><div class="chair"></div><div class="desk"></div><div class="microphone"></div><div class="notes">♪ ♫</div></div>
+      <div class="performer" aria-hidden="true"><div class="performer-shadow"></div><div class="sprite"></div></div>
+      <div class="scene-copy"><p class="cap" id="room-type"></p><h3 id="room-title"></h3><p id="room-copy"></p><a id="room-link" class="pill black">Service details</a></div>
+      <div class="scene-label cap" id="scene-label">NOW PLAYING</div>
+    </div>
+    <div class="tour-footer"><span class="cap">SCROLL TO FOLLOW THE PERFORMER</span><div class="tour-progress"><span></span></div></div>
+  </div>
+</div>
+<div class="wrap catalog"><label for="service-search" class="cap">FIND A SERVICE</label><input id="service-search" type="search" placeholder="Try mixing, photography or film"><div id="catalog"></div><p id="no-results" hidden>No matching services.</p></div>
+</section>
+<section class="dark statement" aria-label="About Genius Studios"><div class="wrap"><p class="cap orange">AUDIOVISUAL STUDIO FOR CREATIVES</p><h2>We make <img src="music.webp" alt=""> music you feel,<br> films <img src="video.webp" alt=""> you remember,<br> and conversations <img src="podcast.webp" alt=""> worth hearing.</h2><p>Recording, filming, photography and editing for artists, creators and brands. Bring us a rough idea or a finished brief and we’ll work through the production with you.</p></div></section>
+<section class="dark pricing" id="pricing"><div class="wrap"><div class="section-head"><div><p class="cap orange">PRICING</p><h2>Pick your setup.</h2></div><p>Every podcast shoot comes with a camera operator, audio engineer and original files.</p></div><div class="toggle" aria-label="Podcast package options"><button aria-pressed="true" data-edited="false">Recording only</button><button aria-pressed="false" data-edited="true">With editing</button></div><div class="packages" id="packages"></div><details><summary>Podcast editing and extras</summary><p>Editing for an episode of up to 60 minutes is ₦100,000. Each additional 30 minutes is ₦50,000. Highlight clips are ₦25,000 for one, ₦60,000 for three, ₦100,000 for five, or ₦180,000 for ten.</p></details><p class="muted">Rates shown are from the Genius Studios client guide. Confirm pricing, availability and any extras with the team before booking.</p><a class="pill orangefill" href="#book" data-mode="Custom quote">Request a custom quote</a></div></section>
+<section class="wrap studios" id="studios"><div><p class="cap orange">STUDIO VISITS</p><h2>See the setup before you book.</h2><p>Tell us what you’re recording or shooting. We’ll confirm the venue, available gear and crew, including when a session takes place at a partner studio.</p><a class="pill black" href="#book" data-mode="Studio tour">Request a studio tour</a></div><figure><img loading="lazy" src="podcast.webp" alt="Illustrative podcast recording setup"><img loading="lazy" src="video.webp" alt="Illustrative cinema camera and operator"><figcaption>Illustrative setups. Ask the team for photos of your proposed venue.</figcaption></figure></section>
+<section class="dark" id="work"><div class="wrap portfolio"><div class="section-head"><div><p class="cap orange">PROJECTS</p><h2>Selected work.</h2></div><a class="pill" href="https://www.instagram.com/geniusstudiosng/">Visit @geniusstudiosng</a></div><div class="filters" id="filters" aria-label="Filter by service"></div><div id="projects" class="stack"></div></div></section>
+<section class="dark listening" id="listen">
+  <div class="wrap split">
+    <div><p class="cap orange">THE LISTENING ROOM</p><h2>Songs we’ve produced.</h2><p>Production by Timi Blaze.</p></div>
+    <ol class="spotify-tracks" aria-label="Songs produced by Genius Studios">
+    <li>
+      <div class="track-heading"><div><h3>Obsess</h3><p>Flowsun</p></div><a href="https://open.spotify.com/track/7q22fHpVtjuZnhyZgCkIGl" aria-label="Open Obsess on Spotify">Open on Spotify</a></div>
+      <iframe title="Obsess by Flowsun on Spotify" src="https://open.spotify.com/embed/track/7q22fHpVtjuZnhyZgCkIGl?theme=0" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </li>
+    <li>
+      <div class="track-heading"><div><h3>Whine</h3><p>Mhimzy</p></div><a href="https://open.spotify.com/track/5ATEzv0xzHM5AuYsuNiNLf" aria-label="Open Whine on Spotify">Open on Spotify</a></div>
+      <iframe title="Whine by Mhimzy on Spotify" src="https://open.spotify.com/embed/track/5ATEzv0xzHM5AuYsuNiNLf?theme=0" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </li>
+    <li>
+      <div class="track-heading"><div><h3>Go Low</h3><p>Mhimzy</p></div><a href="https://open.spotify.com/track/3N1UR1tgsNV3LkPzJ4nF6r" aria-label="Open Go Low on Spotify">Open on Spotify</a></div>
+      <iframe title="Go Low by Mhimzy on Spotify" src="https://open.spotify.com/embed/track/3N1UR1tgsNV3LkPzJ4nF6r?theme=0" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </li>
+    </ol>
+  </div>
+</section>
+<section class="dark stats"><div class="wrap section-head"><div><p class="cap orange">STUDIO IN NUMBERS</p><h2>From the studio.</h2></div><div class="stats-nav"><button aria-label="Previous counters" data-shift="-1">‹</button><button aria-label="Next counters" data-shift="1">›</button></div></div><div class="statstrip" tabindex="0" aria-label="Production counters"><article><strong>—</strong><span>Songs produced</span></article><article><strong>—</strong><span>Videos delivered</span></article><article><strong>—</strong><span>Videos edited</span></article><article><strong>—</strong><span>Podcasts recorded</span></article></div><p class="wrap muted">Production totals are awaiting confirmation.</p></section>
+<section class="wrap faq" id="faq"><h2>Good to know.</h2><details><summary>Can I visit before paying?</summary><p>Yes. Request a tour with your preferred location and date. The team will confirm the venue and an available time.</p></details><details><summary>How do I find out what my project will cost?</summary><p>Compare the podcast packages above, or request a quote. Share your brief, deadline and budget so we can confirm scope and price.</p></details><details><summary>What happens after I send an enquiry?</summary><p>The team confirms availability, turnaround, deliverables and applicable terms before a booking is final.</p></details><details><summary>What are the deposit, cancellation and rescheduling terms?</summary><p>Ask the team to confirm the terms for your package and location in writing before paying.</p></details></section>
+<section class="book" id="book"><div class="wrap split"><div><p class="cap">CONTACT</p><h2>Let’s make<br>something<span>.</span></h2><p>Plan a session, ask for a quote or arrange a studio visit.</p></div><form id="enquiry"><div class="form-grid"><label>Enquiry type<select name="Type"><option>Booking enquiry</option><option>Custom quote</option><option>Studio tour</option></select></label><label>Service<select name="Service" id="service-options" required></select></label><label>Name<input name="Name" required autocomplete="name"></label><label>Email<input type="email" name="Email" required autocomplete="email"></label><label>Preferred date<input name="Preferred date" type="date"></label><label>Location or area<input name="Location"></label><label>Estimated budget<input name="Budget" placeholder="Optional, in ₦"></label></div><label>Tell us about the project<textarea name="Brief" rows="4" required></textarea></label><p class="small">This prepares a message for you to send to Genius Studios on Instagram.</p><button class="pill black" type="submit">Prepare my enquiry</button><div id="enquiry-result" hidden><label>Copy this message<textarea id="message" rows="6" readonly></textarea></label><button type="button" id="copy" class="pill black">Copy enquiry</button> <a class="pill black" href="https://ig.me/m/geniusstudiosng" target="_blank" rel="noopener">Open Instagram messages</a><p id="form-status" role="status"></p></div></form></div></section>
+</main><footer class="dark"><div class="wrap"><a class="brand" href="#top"><span class="mark" aria-hidden="true">✳</span><span>GENIUS<br>STUDIOS.</span></a><div><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="https://www.instagram.com/geniusstudiosng/">Instagram</a></div><small>© 2026 Genius Studios</small></div></footer>
+</body></html>
