@@ -26,7 +26,7 @@ body {font:400 1rem/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
 .hero-copy {padding-block:clamp(3rem,8vw,6rem)}
 .eyebrow {margin-bottom:.65rem}
 h1 {font-size:clamp(2.25rem,5vw,4rem);font-weight:600;line-height:1.06}
-.hero-copy p:last-child {max-width:47ch;margin-top:1rem}
+.hero-copy h1 ~ p {max-width:58ch;margin-top:1rem}
 .section {padding-block:1.8rem}
 h2 {font-size:1.5rem;line-height:1.2;letter-spacing:-.025em;margin-bottom:.65rem}
 h3 {font-size:1.0625rem}
@@ -43,24 +43,29 @@ tbody th {font-weight:500}
 details {padding:0;margin-top:.65rem}
 details summary {padding-block:.65rem}
 details p {padding-bottom:0}
-@media (max-width:420px) {th,td {padding-inline:.25rem}.dates th:first-child {width:46%}}
+@media (max-width:420px) {th,td {padding-inline:.25rem}}
+.session-list {list-style:none;margin:1.25rem 0 0;padding:0}
+.session-list li {border-top:1px solid #343137;padding:1rem 0}
+.session-list p {margin-top:.25rem}
+.session-list .dates {color:#ded7e4;font-variant-numeric:tabular-nums}
+.dates span {white-space:nowrap}
 </style>
 </head>
 <body><main>
 <header class="hero podcast-hero"><div class="hero-copy">
   <p class="eyebrow">December 2026 · January 2027</p>
   <h1>Genius Studios Open Day</h1>
-  <p>Record a song or podcast, film a performance, or make reels for your business. Genius Studios provides the space, equipment and production team.</p>
+  <p>Have a song you want to record, a conversation you’d like to turn into a podcast, or something you want to say on camera? This December and January, you can book a session to make it at Genius Studios.</p>
+  <p>Each Open Day is dedicated to one kind of production. Bring what you want to record. Our crew handles the cameras, microphones and studio setup, and works with you through the session.</p>
 </div></header>
-<section class="column section" aria-labelledby="sessions"><h2 id="sessions">Choose your Open Day</h2>
-  <p>Choose one experience and one of its listed dates. Each day has 10–12 slots.</p>
-  <table class="dates" aria-labelledby="sessions"><thead><tr><th scope="col">Experience</th><th scope="col">Dec 2026</th><th scope="col">Jan 2027</th></tr></thead>
-  <tbody>
-    <tr><th scope="row">Talking Heads &amp; Reels</th><td>17 or 28</td><td>7</td></tr>
-    <tr><th scope="row">Music Production &amp; Recording</th><td>18 or 21</td><td>8</td></tr>
-    <tr><th scope="row">DROP MIC — Performance Videos</th><td>19 or 29</td><td>9</td></tr>
-    <tr><th scope="row">Podcasts</th><td>20 or 30</td><td>10</td></tr>
-  </tbody></table>
+<section class="column section" aria-labelledby="sessions"><h2 id="sessions">Sessions and dates</h2>
+  <p>Choose one date for the session you want. Each day has 10–12 slots.</p>
+  <ul class="session-list">
+    <li><h3>Talking Heads &amp; Reels</h3><p>Speak directly to camera for a reel or a video about your business.</p><p class="dates"><span>17 Dec 2026</span> · <span>28 Dec 2026</span> · <span>7 Jan 2027</span></p></li>
+    <li><h3>Music Production &amp; Recording</h3><p>Work on your song with the studio team and record your vocals.</p><p class="dates"><span>18 Dec 2026</span> · <span>21 Dec 2026</span> · <span>8 Jan 2027</span></p></li>
+    <li><h3>DROP MIC — Performance Videos</h3><p>Perform your song on camera while our crew films it.</p><p class="dates"><span>19 Dec 2026</span> · <span>29 Dec 2026</span> · <span>9 Jan 2027</span></p></li>
+    <li><h3>Podcasts</h3><p>Sit down at the mic to record a conversation or a solo episode.</p><p class="dates"><span>20 Dec 2026</span> · <span>30 Dec 2026</span> · <span>10 Jan 2027</span></p></li>
+  </ul>
 </section>
 <section class="column section" aria-labelledby="booking"><h2 id="booking">How to book</h2>
   <ol class="steps">
