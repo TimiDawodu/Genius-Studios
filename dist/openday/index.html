@@ -3,105 +3,88 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Genius Studios Open Day — Book Your Session</title>
-<meta name="description" content="Explore Genius Studios Open Day sessions for podcasts, music, performances and reels. Choose a date, register and book.">
+<meta name="theme-color" content="#101012">
+<title>Genius Studios Open Day — Professional Production From ₦50,000</title>
+<meta name="description" content="Produce your next song, film a reel, shoot a performance video or record a podcast with Genius Studios. Open Day sessions from ₦50,000. Book on WhatsApp.">
 <link rel="canonical" href="https://geniusstudios.com.ng/openday/">
 <style>
-:root {color-scheme:dark;color:#faf7fc;background:#101012}
-*,*::before,*::after {box-sizing:border-box}
-body,h1,h2,h3,p {margin:0}
-main {max-width:80rem;margin:auto;background:#181719;min-height:100vh}
-.hero {background:linear-gradient(90deg,rgba(8,7,10,.9),rgba(8,7,10,.62)),url("/podcast.webp") center 48%/cover}
-.eyebrow {font-size:.95rem}
-.column {border-bottom:1px solid #343137}
-.pill {display:inline-flex;align-items:center;justify-content:center;padding:.65rem 1.6rem;border-radius:2rem;background:#fbf7ff;color:#211d26;text-decoration:none;font-weight:600}
-.pill:hover {background:#e6ddea}
-summary {cursor:pointer}
-a {color:inherit}
-:focus-visible {outline:2px solid #e5caff;outline-offset:4px}
-
-body {font:400 1rem/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
-.hero {min-height:0;text-align:left}
-.hero-copy,.column {width:min(43rem,calc(100% - 2.5rem));margin-inline:auto}
-.hero-copy {padding-block:clamp(3rem,8vw,6rem)}
-.eyebrow {margin-bottom:.65rem}
-h1 {font-size:clamp(2.25rem,5vw,4rem);font-weight:600;line-height:1.06}
-.hero-copy h1 ~ p {max-width:58ch;margin-top:1rem}
-.section {padding-block:1.8rem}
-h2 {font-size:1.5rem;line-height:1.2;letter-spacing:-.025em;margin-bottom:.65rem}
-h3 {font-size:1.0625rem}
-table {width:100%;border-collapse:collapse;margin:.9rem 0;font-variant-numeric:tabular-nums}
-th,td {text-align:left;vertical-align:top;padding:.7rem .45rem;border-bottom:1px solid #ffffff26}
-th:first-child,td:first-child {padding-left:0}
-thead th {color:#d5cfd8;font-size:.9rem;font-weight:500}
-tbody th {font-weight:500}
-.steps {margin:0;padding:0;list-style:none}
-.steps li {padding-block:.7rem}
-.steps p {margin:.2rem 0 .65rem}
-.pill {min-height:44px}
-.contact {display:inline-block;margin-top:.65rem;text-underline-offset:.2em}
-details {padding:0;margin-top:.65rem}
-details summary {padding-block:.65rem}
-details p {padding-bottom:0}
-@media (max-width:420px) {th,td {padding-inline:.25rem}}
-.session-list {list-style:none;margin:1.25rem 0 0;padding:0}
-.session-list li {border-top:1px solid #343137;padding:1rem 0}
-.session-list p {margin-top:.25rem}
-.session-list .dates {color:#ded7e4;font-variant-numeric:tabular-nums}
-.dates span {white-space:nowrap}
-.schedule {overflow-x:auto;margin:.75rem 0}
-.schedule table {min-width:38rem}
-.schedule caption {text-align:left}
-.hero-copy h1 ~ p {max-width:61ch}
-.booking-link {text-underline-offset:.2em;font-weight:600}
-.steps h4 {font-size:1rem;margin:1.25rem 0 .25rem}
-.bank-details {display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;margin:1rem 0}
-.bank-details dd {margin:0;font-variant-numeric:tabular-nums}
+:root{color-scheme:dark;color:#faf7fc;background:#101012;font:400 1rem/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+main{max-width:80rem;margin:auto;background:#181719;min-height:100vh}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:2px solid #e5caff;outline-offset:4px}
+.wrap{width:min(58rem,calc(100% - 2.5rem));margin-inline:auto}
+.hero{background:linear-gradient(90deg,rgba(8,7,10,.93),rgba(8,7,10,.68)),url("/podcast.webp") center 48%/cover}
+.hero-copy{padding-block:clamp(3rem,8vw,6rem);max-width:58rem}
+.eyebrow{font-size:.95rem;font-weight:600;margin-bottom:1rem;color:#ebe3ef}
+h1{font-size:clamp(2.35rem,6vw,4rem);font-weight:650;line-height:1.05;letter-spacing:-.045em;max-width:18ch}
+.hero-copy>p:not(.eyebrow){max-width:57ch;margin-top:1.15rem;color:#f0ebf3}
+.hero-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.65rem}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.3rem;border-radius:2rem;background:#fbf7ff;color:#211d26;text-decoration:none;font-size:.95rem;font-weight:650;text-align:center}
+.pill:hover{background:#e6ddea}
+.text-link{text-underline-offset:.25em;font-weight:550}
+section{padding-block:clamp(2rem,5vw,3.5rem)}
+h2{font-size:clamp(1.65rem,4vw,2.3rem);letter-spacing:-.035em;line-height:1.15;margin-bottom:.8rem}
+.intro{color:#ded7e4;max-width:64ch}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.5rem}
+.offer{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:clamp(1.15rem,3vw,1.6rem);border:1px solid #39353d;border-radius:16px;background:#211f23;scroll-margin-top:1rem}
+.offer-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.35rem 1rem;width:100%;margin-bottom:1rem}
+.kicker{font-size:.88rem;color:#ded7e4;font-weight:550}
+.price{font-size:1.45rem;font-weight:650;letter-spacing:-.03em;white-space:nowrap}
+h3{font-size:1.45rem;font-weight:600;line-height:1.17;letter-spacing:-.02em}
+.description{margin-top:.6rem;color:#ece6ef}
+.dates{font-size:.95rem;color:#ded7e4;margin-block:1rem 1.2rem}
+.offer .pill{margin-top:auto;width:100%}
+.proof{margin-top:1.3rem;font-size:.95rem;color:#ded7e4}
+.column{border-top:1px solid #39353d}
+.column p{max-width:64ch;margin-top:.75rem}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.25rem 0 1.5rem;padding:0;list-style:none}
+.steps li{border-top:1px solid #39353d;padding-top:.8rem}
+.steps strong{display:block;margin-bottom:.2rem}
+.steps p{margin:0;color:#ded7e4;font-size:.95rem}
+footer{border-top:1px solid #39353d;padding-block:1.5rem;color:#ded7e4;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;justify-content:space-between}
+@media(max-width:620px){
+.wrap{width:calc(100% - 2rem)}
+.offers,.steps{grid-template-columns:1fr}
+.hero-actions .pill{width:100%}
+.hero-actions{gap:1rem}
+.offer-top{gap:.35rem .7rem}
+}
 </style>
 </head>
 <body><main>
-<header class="hero"><div class="hero-copy">
-  <p class="eyebrow">Genius Studios Open Day</p>
-  <h1>At Genius, we start with a simple belief.</h1>
-  <p>More people should have access to a professional studio and a team that can help bring their ideas to life.</p>
-  <p><strong>Open Day Sessions do just that.</strong></p>
-  <p>Come in and film a talking-head reel for social media, record a long-form podcast, produce and record a song, or shoot a performance video for your next release. Work with our crew on a pilot or demo before committing to a bigger project, or create something you’re ready to share.</p>
+<header class="hero"><div class="wrap hero-copy">
+<p class="eyebrow">Genius Studios Open Day Sessions</p>
+<h1>Bring your next creative project to life. From just ₦50,000.</h1>
+<p>Get access to a professional studio, production equipment and an experienced creative team at a fraction of our regular production rates.</p>
+<p><strong>No separate production fee for the included deliverables.</strong> Just pay your access fee.</p>
+<div class="hero-actions"><a class="pill" href="https://wa.me/2348092323235?text=Hi%20Genius%20Studios!%20I%E2%80%99m%20interested%20in%20an%20Open%20Day%20session.%20Please%20help%20me%20choose%20a%20production%20experience%20and%20confirm%20availability.">Book on WhatsApp</a><a class="text-link" href="#sessions">Explore the experiences</a></div>
 </div></header>
-<section class="section column" aria-labelledby="sessions">
-  <h2 id="sessions">Choose your Open Day</h2>
-  <div class="schedule" role="region" aria-labelledby="sessions" tabindex="0">
-    <table><thead><tr><th scope="col">Experience</th><th scope="col">Open Day dates</th><th scope="col">Your access fee</th><th scope="col">Potential production value</th><th scope="col">Slots per day</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">Talking Heads &amp; Reels</th><td>17 &amp; 28 Dec 2026; 7 Jan 2027</td><td>₦50,000</td><td>Up to ₦300,000</td><td>10–12</td></tr>
-      <tr><th scope="row">Music Production &amp; Recording</th><td>18 &amp; 21 Dec 2026; 8 Jan 2027</td><td>₦50,000</td><td>Up to ₦1,000,000</td><td>10–12</td></tr>
-      <tr><th scope="row">Performance Videos</th><td>19 &amp; 29 Dec 2026; 9 Jan 2027</td><td>₦50,000</td><td>₦300,000–<wbr>₦400,000</td><td>10–12</td></tr>
-      <tr><th scope="row">Podcasts</th><td>20 &amp; 30 Dec 2026; 10 Jan 2027</td><td>₦65,000</td><td>₦500,000–<wbr>₦600,000+</td><td>10–12</td></tr>
-    </tbody></table>
-  </div>
-  <p>Your access fee covers production for your selected Open Day session.</p>
+<section class="wrap" aria-labelledby="sessions">
+<h2 id="sessions">Choose what you want to create.</h2>
+<div class="offers"><article class="offer" id="music"><div class="offer-top"><p class="kicker">Music Production &amp; Recording</p><p class="price">₦50,000</p></div><h3>Record your next song.</h3><p class="description">Production, vocal recording, mixing and mastering for one song.</p><p class="dates">8 January 2027</p><a class="pill" href="https://wa.me/2348092323235?text=Hi%20Genius%20Studios!%20I%E2%80%99m%20interested%20in%20the%20Music%20Production%20%26%20Recording%20Open%20Day%20on%208%20January%202027%20for%20%E2%82%A650%2C000.%20Is%20a%20session%20available%3F">Book music production on WhatsApp</a></article>
+<article class="offer" id="reels"><div class="offer-top"><p class="kicker">Talking Heads &amp; Reels</p><p class="price">₦50,000</p></div><h3>Create content that stands out.</h3><p class="description">One professionally filmed and edited talking-head video or social media reel.</p><p class="dates">28 December 2026 or 7 January 2027</p><a class="pill" href="https://wa.me/2348092323235?text=Hi%20Genius%20Studios!%20I%E2%80%99m%20interested%20in%20the%20Talking%20Heads%20%26%20Reels%20Open%20Day%20for%20%E2%82%A650%2C000.%20Which%20sessions%20are%20available%20on%2028%20December%20or%207%20January%3F">Book a reel on WhatsApp</a></article>
+<article class="offer" id="performance"><div class="offer-top"><p class="kicker">Performance Videos</p><p class="price">₦50,000</p></div><h3>Give your music a visual experience.</h3><p class="description">One professionally filmed and edited performance video for your song.</p><p class="dates">29 December 2026 or 9 January 2027</p><a class="pill" href="https://wa.me/2348092323235?text=Hi%20Genius%20Studios!%20I%E2%80%99m%20interested%20in%20the%20Performance%20Video%20Open%20Day%20for%20%E2%82%A650%2C000.%20Which%20sessions%20are%20available%20on%2029%20December%20or%209%20January%3F">Book a performance video on WhatsApp</a></article>
+<article class="offer" id="podcasts"><div class="offer-top"><p class="kicker">Podcasts</p><p class="price">₦65,000</p></div><h3>Record your first or next podcast.</h3><p class="description">One professionally recorded and edited podcast episode.</p><p class="dates">30 December 2026 or 10 January 2027</p><a class="pill" href="https://wa.me/2348092323235?text=Hi%20Genius%20Studios!%20I%E2%80%99m%20interested%20in%20the%20Podcast%20Open%20Day%20for%20%E2%82%A665%2C000.%20Which%20sessions%20are%20available%20on%2030%20December%20or%2010%20January%3F">Book a podcast on WhatsApp</a></article></div>
+<p class="proof">See our work: <a class="text-link" href="https://www.instagram.com/geniusstudiosng/">Genius Studios on Instagram</a> or <a class="text-link" href="/#listen">listen to songs we’ve produced</a>.</p>
 </section>
-<section class="section column" aria-labelledby="booking">
-  <h2 id="booking">How to register and pay</h2>
-  <ol class="steps">
-    <li><h3>1. Register online</h3>
-      <p>Choose your session and studio date, enter your details and submit the form. Everyone must register, including anyone paying by bank transfer.</p>
-      <a class="pill" href="https://tally.so/r/laqEKp" target="_blank" rel="noopener">Register</a>
-    </li>
-    <li><h3>2. Pay your access fee</h3>
-      <p>Choose either payment method below.</p>
-      <h4>Pay online with KindlyBook</h4>
-      <p>Select the same experience you registered for. KindlyBook asks for a date and time at checkout. Your studio date is the one you chose on the registration form.</p>
-      <a class="pill" href="https://kindlybook.me/GeniusStudiosng/cat_4319" target="_blank" rel="noopener">Book and pay online</a>
-      <h4>Pay by bank transfer</h4>
-      <p>Transfer the access fee for your selected session to this account.</p>
-      <dl class="bank-details">
-        <dt>Bank</dt><dd>GTBank</dd>
-        <dt>Account name</dt><dd>Genius Creative Brands</dd>
-        <dt>Account number</dt><dd><strong>0428981766</strong></dd>
-      </dl>
-      <p>After transferring, send your receipt to the studio on WhatsApp with the name and session date you used on the form.</p>
-      <a class="booking-link" href="https://wa.me/2348092323235">WhatsApp the studio · 0809 232 3235</a>
-    </li>
-  </ol>
+<section class="column wrap" aria-labelledby="why">
+<h2 id="why">Why are we doing this?</h2>
+<p>We believe more people should have access to professional creative production.</p>
+<p>Open Day Sessions are our way of introducing you to the Genius Studios production experience, helping you bring an idea to life without the financial commitment of a full-scale production.</p>
+<p>Whether you're creating your first project or your hundredth, we'd love to work with you.</p>
 </section>
+<section class="column wrap" aria-labelledby="booking">
+<h2 id="booking">Ready to create?</h2>
+<ol class="steps">
+<li><strong>1. Choose your experience.</strong><p>Tell us what you want to create on WhatsApp.</p></li>
+<li><strong>2. Confirm your session.</strong><p>Our team will confirm the date, time, venue and deliverables.</p></li>
+<li><strong>3. Pay and book.</strong><p>Receive payment instructions and secure your session once payment is confirmed.</p></li>
+</ol>
+<a class="pill" href="https://wa.me/2348092323235?text=Hi%20Genius%20Studios!%20I%E2%80%99m%20interested%20in%20an%20Open%20Day%20session.%20Please%20help%20me%20choose%20a%20production%20experience%20and%20confirm%20availability.">Book your session on WhatsApp</a>
+<p>Questions? Chat with us on <a class="text-link" href="https://wa.me/2348092323235?text=Hi%20Genius%20Studios!%20I%E2%80%99m%20interested%20in%20an%20Open%20Day%20session.%20Please%20help%20me%20choose%20a%20production%20experience%20and%20confirm%20availability.">0809 232 3235</a>.</p>
+</section>
+<footer><div class="wrap"><a href="/">Genius Studios</a><a href="https://www.instagram.com/geniusstudiosng/">Instagram</a></div></footer>
 </main></body></html>
